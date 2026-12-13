@@ -5,7 +5,7 @@ go 1.27
 require (
 	cloud.google.com/go/storage v1.71.1
 	github.com/fsouza/fake-gcs-server v1.56.1
-	go.laravel.com v0.2.0
+	go.laravel.com v0.3.0
 	google.golang.org/api v0.317.0
 )
 
